@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Takar · Studi Kasus UI/UX · Abdul Aziz Mushthofa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Lompat ke konten</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-mark">
+        <span class="brand-serif">Takar</span>
+        <span class="brand-sep">/</span>
+        <span class="brand-sub">Portofolio UI/UX</span>
+      </a>
+      <nav class="main-nav" aria-label="Navigasi studi kasus">
+        <a href="#profil">01 Profil</a>
+        <a href="#empathize">02 Empathize</a>
+        <a href="#define">03 Define</a>
+        <a href="#ideate">04 Ideate</a>
+        <a href="#prototype">05 Prototype</a>
+        <a href="#test">06 Test</a>
+        <a href="#refleksi">07 Refleksi</a>
+      </nav>
+      <button type="button" id="theme-toggle" class="theme-btn" aria-label="Ubah tema halaman">
+        Mode Terang
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO -->
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">PROYEK UAS PERANCANGAN UI/UX · TRPL POLITEKNIK NEGERI MADIUN</p>
+          <h1>Takar: Masak enak tidak harus mahal, dari 1 hingga 50 porsi.</h1>
+          <p class="hero-lead">
+            Perancangan aplikasi resep hemat, pengatur takaran otomatis, estimasi biaya per porsi, dan panduan memasak bersuara untuk pengguna rumahan serta penulis resep Indonesia.
+          </p>
+          <div class="hero-actions">
+            <a href="#prototype" class="btn-primary">Coba Prototipe Interaktif</a>
+            <a href="#profil" class="btn-secondary">Mulai dari 01 Profil Proyek</a>
+          </div>
+          <dl class="hero-meta">
+            <div>
+              <dt>Mahasiswa</dt>
+              <dd>Abdul Aziz Mushthofa · 254311015</dd>
+            </div>
+            <div>
+              <dt>Kelas &amp; Prodi</dt>
+              <dd>TRPL 3A · Politeknik Negeri Madiun</dd>
+            </div>
+            <div>
+              <dt>Dosen Pengampu</dt>
+              <dd>Rahmania Kumalasari, S.Kom., M.Kom.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Tactile Light Parchment App Preview floating on Studio Canvas -->
+        <aside class="hero-motif" aria-label="Pratinjau pengatur porsi otomatis">
+          <div class="motif-kicker">FITUR INTI · PENGATUR PORSI OTOMATIS</div>
+          <h2 class="motif-title">Ayam Kecap Rumahan</h2>
+          <p class="motif-sub">Klik jumlah porsi untuk menguji perhitungan takaran dan biaya:</p>
+          <div class="portion-tabs" role="group" aria-label="Pilih porsi">
+            <button type="button" class="portion-btn" data-hero-portion="1">1 porsi</button>
+            <button type="button" class="portion-btn is-active" data-hero-portion="5">5 porsi</button>
+            <button type="button" class="portion-btn" data-hero-portion="20">20 porsi</button>
+            <button type="button" class="portion-btn" data-hero-portion="50">50 porsi</button>
+          </div>
+          <div class="motif-budget">
+            <div>
+              <span class="budget-label" id="hero-budget-label">Estimasi 5 porsi</span>
+              <strong class="budget-total" id="hero-budget-total">Rp 45.000</strong>
+            </div>
+            <span class="budget-per">Rp 9.000 / porsi</span>
+          </div>
+          <ul class="motif-ingredients" id="hero-ingredients">
+            <li><span>Ayam potong</span><strong>500 g</strong></li>
+            <li><span>Kecap manis</span><strong>3 sdm</strong></li>
+            <li><span>Bawang putih</span><strong>4 siung</strong></li>
+            <li><span>Garam (tak dikali penuh)</span><strong>1 sdt</strong></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 01 · PROFIL PROYEK & IDENTITAS -->
+    <section id="profil" class="section section-surface">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">01 · PROFIL PROYEK &amp; IDENTITAS</p>
+          <h2>Profil proyek &amp; identitas <em>mahasiswa</em>.</h2>
+          <p class="section-desc">
+            Disusun sebagai tugas Proyek UAS mata kuliah Perancangan UI/UX, Program Studi Teknologi Rekayasa Perangkat Lunak, Jurusan Teknik, Politeknik Negeri Madiun.
+          </p>
+        </div>
+
+        <dl class="identity-grid" aria-label="Identitas mahasiswa dan proyek">
+          <div class="identity-cell">
+            <dt>NAMA MAHASISWA</dt>
+            <dd>Abdul Aziz Mushthofa</dd>
+          </div>
+          <div class="identity-cell">
+            <dt>NIM / KELAS</dt>
+            <dd>254311015 · TRPL 3A</dd>
+          </div>
+          <div class="identity-cell">
+            <dt>DOSEN PENGAMPU</dt>
+            <dd>Rahmania Kumalasari, S.Kom., M.Kom.</dd>
+          </div>
+          <div class="identity-cell">
+            <dt>MATA KULIAH / PROYEK</dt>
+            <dd>UAS Perancangan UI/UX · Takar (Resep Hemat &amp; Pengatur Porsi)</dd>
+          </div>
+        </dl>
+
+        <div class="editorial-split">
+          <div class="editorial-left">
+            <p class="kicker">FILOSOFI NAMA</p>
+            <h3>Mengapa dinamakan <em>Takar</em>?</h3>
+            <p class="editorial-quote">
+              Berakar dari kata <em>takaran</em> (ukuran bumbu yang pas di dapur Nusantara) dan <em>menakar</em> (menimbang porsi serta anggaran dengan bijak).
+            </p>
+          </div>
+          <div class="editorial-right">
+            <div class="ledger-item">
+              <span class="ledger-tag">APA YANG DIRANCANG &amp; UNTUK SIAPA</span>
+              <p>Aplikasi mobile pencarian resep hemat dan panduan memasak bersuara yang menyasar mahasiswa kos, pengguna rumahan, serta penulis resep komunitas yang ingin membagikan takaran jelas.</p>
+            </div>
+            <div class="ledger-item">
+              <span class="ledger-tag">KENAPA TAKAR DIRANCANG</span>
+              <p>Mayoritas aplikasi resep hanya mencantumkan takaran statis (mis. 2-3 porsi) tanpa estimasi biaya belanja dan tanpa filter alat dapur terbatas seperti <em>Rice Cooker</em> atau satu wajan.</p>
+            </div>
+            <div class="ledger-item">
+              <span class="ledger-tag">PERAN &amp; DELIVERABLE</span>
+              <p>End-to-end UI/UX Design: Information Architecture, 7 alur Wireflow, 41 Design Tokens (Figma Variables), UI Kit anti-slop, serta 17 layar High-Fidelity interaktif.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · EMPATHIZE -->
+    <section id="empathize" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">02 · EMPATHIZE</p>
+          <h2>Memahami Pengguna &amp; Kesulitan Nyata di Dapur</h2>
+          <p class="section-desc">
+            Pemetaan kebutuhan dari 3 profil pengguna utama berdasarkan skenario memasak harian, memasak acara skala besar, dan menulis resep komunitas.
+          </p>
+        </div>
+
+        <div class="persona-grid">
+          <article class="persona-card">
+            <span class="ledger-tag">PROFIL 01 · MAHASISWA KOS</span>
+            <h3>Alat Terbatas &amp; Anggaran Harian</h3>
+            <p>Hanya punya <em>Rice Cooker</em> atau satu wajan dengan anggaran makan di bawah Rp 10.000 per porsi. Sering bingung mencari resep yang sesuai alat dan isi dompet.</p>
+          </article>
+          <article class="persona-card">
+            <span class="ledger-tag">PROFIL 02 · PENGGUNA RUMAHAN / ACARA</span>
+            <h3>Skala Porsi 1 hingga 50 Orang</h3>
+            <p>Saat memasak untuk acara keluarga atau kegiatan kampus (20-50 porsi), mengalikan bumbu seperti garam secara mentah membuat masakan keasinan dan biaya meleset.</p>
+          </article>
+          <article class="persona-card">
+            <span class="ledger-tag">PROFIL 03 · PENULIS RESEP KOMUNITAS</span>
+            <h3>Takaran Sering Tidak Jelas</h3>
+            <p>Menulis resep di HP saat tangan sibuk di dapur terasa merepotkan. Satuan seperti "secukupnya" membuat pembaca gagal saat mencoba ulang resepnya.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 · DEFINE -->
+    <section id="define" class="section section-surface">
+      <div class="container define-grid">
+        <div>
+          <p class="kicker">03 · DEFINE</p>
+          <h2>Merumuskan Masalah Inti</h2>
+          <div class="define-box">
+            <span class="ledger-tag">RUMUSAN MASALAH</span>
+            <p>
+              Pengguna kesulitan menemukan resep hemat yang sesuai alat dapur mereka, tidak memiliki panduan penyesuaian takaran dan biaya untuk porsi berbeda (1 sampai 50 orang), serta repot menyentuh layar HP dengan tangan basah saat mengikuti langkah memasak.
+            </p>
+          </div>
+        </div>
+        <div class="hmw-list">
+          <span class="ledger-tag">PERTANYAAN PEMICU SOLUSI (HOW MIGHT WE)</span>
+          <ol class="hmw-ol">
+            <li>Bagaimana agar pengguna bisa menyaring resep langsung berdasarkan <strong>alat yang dimiliki</strong> dan <strong>batas biaya per porsi</strong>?</li>
+            <li>Bagaimana agar satu resep dapat otomatis menyesuaikan <strong>takaran bahan &amp; total biaya</strong> dari 1 hingga 50 porsi tanpa membuat bumbu terlalu asin?</li>
+            <li>Bagaimana agar pengguna bisa mengikuti langkah memasak <strong>tanpa menyentuh layar</strong> dan penulis dapat mencatat bahan dengan <strong>satuan yang jelas lewat suara</strong>?</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · IDEATE -->
+    <section id="ideate" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">04 · IDEATE</p>
+          <h2>Menghasilkan &amp; Memilih 3 Pilar Solusi</h2>
+        </div>
+
+        <ol class="ideate-ledger">
+          <li>
+            <span class="fl-num">01</span>
+            <div class="fl-name">Filter Alat Dapur &amp; Batas Biaya</div>
+            <div class="fl-note">Pengguna langsung memilih alat yang tersedia (<code>Rice Cooker</code>, <code>Wajan</code>, <code>Oven</code>) dan batas maksimal biaya per porsi (mis. <code>&le; Rp 10.000</code>) sebelum melihat daftar resep.</div>
+          </li>
+          <li>
+            <span class="fl-num">02</span>
+            <div class="fl-name">Pengatur Porsi 1 / 5 / 20 / 50 + Peringatan Bumbu</div>
+            <div class="fl-note">Tombol porsi menghitung ulang gramasi dan estimasi total biaya secara otomatis, disertai label <em>bumbu tak dikali penuh</em> dan catatan porsi besar agar masakan tidak gagal rasa.</div>
+          </li>
+          <li>
+            <span class="fl-num">03</span>
+            <div class="fl-name">Mode Masak Bersuara &amp; Catat Resep via Suara</div>
+            <div class="fl-note">Layar memasak memakai tipografi besar (24-28px), fitur <em>Layar tetap menyala</em>, dan pembacaan suara langkah demi langkah. Penulis juga bisa mendikte bahan lewat suara dengan validasi satuan otomatis.</div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 05 · PROTOTYPE, UI KIT & INTERAKTIF -->
+    <section id="prototype" class="section section-proto">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">05 · PROTOTYPE &amp; DESIGN SYSTEM</p>
+          <h2>Dari UI Kit hingga Prototipe Interaktif 17 Layar</h2>
+          <p class="section-desc">
+            Penjabaran sistem visual aplikasi Takar diikuti simulator interaktif 3 mode: Prototipe Lokal 17 Layar, Mini-Demo Skala Porsi &amp; Biaya, dan Figma Embed langsung.
+          </p>
+        </div>
+
+        <!-- 5A: UI Kit Artboard -->
+        <div class="uikit-board">
+          <div class="uk-block">
+            <div class="uk-block-head">
+              <h3>A. Palet Warna &amp; Kontras WCAG AA</h3>
+              <span>Aplikasi memakai kanvas terang ramah dapur (#FAF7F2) · Semua pasangan teks &ge; 4.5:1</span>
+            </div>
+            <div class="uk-swatches">
+              <div class="uk-swatch" style="background:#FAF7F2;color:#1F1A17;border:1px solid #D2C6B5;">
+                <span class="uk-hex">#FAF7F2 · 15.2:1</span>
+                <strong>Warm Parchment</strong>
+                <small>bg/canvas</small>
+              </div>
+              <div class="uk-swatch" style="background:#F2ECE2;color:#1F1A17;border:1px solid #D2C6B5;">
+                <span class="uk-hex">#F2ECE2 · 13.8:1</span>
+                <strong>Subtle Linen</strong>
+                <small>bg/subtle</small>
+              </div>
+              <div class="uk-swatch" style="background:#1F1A17;color:#FFFFFF;">
+                <span class="uk-hex">#1F1A17 · 16.4:1</span>
+                <strong>Deep Espresso</strong>
+                <small>text/primary</small>
+              </div>
+              <div class="uk-swatch" style="background:#B84220;color:#FFFFFF;">
+                <span class="uk-hex">#B84220 · 5.3:1</span>
+                <strong>Terracotta Spice</strong>
+                <small>action/primary</small>
+              </div>
+              <div class="uk-swatch" style="background:#2E5E4E;color:#FFFFFF;">
+                <span class="uk-hex">#2E5E4E · 7.6:1</span>
+                <strong>Herb Sage</strong>
+                <small>status/hemat</small>
+              </div>
+              <div class="uk-swatch" style="background:#9A5B13;color:#FFFFFF;">
+                <span class="uk-hex">#9A5B13 · 5.2:1</span>
+                <strong>Toasted Amber</strong>
+                <small>status/warning</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="uk-block">
+            <div class="uk-block-head">
+              <h3>B. Tipografi, Komponen 48px &amp; UI States (R-27)</h3>
+              <span>Fraunces (editorial buku masak) + Plus Jakarta Sans (keterbacaan angka &amp; takaran)</span>
+            </div>
+            <div class="uk-comp-grid">
+              <div class="uk-comp-col">
+                <div class="uk-col-label">TOMBOL (48PX TAP TARGET)</div>
+                <button type="button" class="m-btn m-btn-primary">Mulai Masak</button>
+                <button type="button" class="m-btn m-btn-secondary">Lihat Ulasan (28)</button>
+                <button type="button" class="m-btn m-btn-subtle">Simpan ke Koleksi</button>
+                <button type="button" class="m-btn" disabled style="background:#E5DDD0;color:#73665C;cursor:not-allowed;">Terbitkan Resep (Disabled)</button>
+              </div>
+              <div class="uk-comp-col">
+                <div class="uk-col-label">INPUT, VALIDASI &amp; CHIPS</div>
+                <div class="m-field">
+                  <label>Cari resep atau bahan (Focused)</label>
+                  <input type="text" value="telur, nasi" readonly style="border-color:#B84220;border-width:1.5px;" />
+                </div>
+                <div class="m-field">
+                  <label>Takaran Garam (Error State)</label>
+                  <input type="text" value="Belum diisi" readonly style="border-color:#A62B2B;border-width:1.5px;color:#73665C;" />
+                  <span style="font-size:11px;color:#A62B2B;font-weight:600;">Masukkan angka dan satuan (mis. 1 sdt)</span>
+                </div>
+                <div class="m-chip-row" style="margin-top:4px;">
+                  <span class="m-chip is-active">Rice Cooker</span>
+                  <span class="m-chip">Wajan</span>
+                  <span class="m-chip is-sage">&le; Rp 10.000 &times;</span>
+                </div>
+              </div>
+              <div class="uk-comp-col">
+                <div class="uk-col-label">UI STATES (EMPTY · LOADING · ERROR)</div>
+                <div class="uk-state-box">
+                  <small>EMPTY STATE</small>
+                  <strong>Belum ada resep tersimpan</strong>
+                  <p>Simpan resep dari Beranda agar takaran dan biayanya mudah dibuka saat di dapur.</p>
+                </div>
+                <div class="uk-state-box">
+                  <small>LOADING STATE</small>
+                  <strong>Menghitung ulang 20 porsi...</strong>
+                  <p>Menyesuaikan daftar bahan, tips porsi besar, dan perkiraan biaya per porsi.</p>
+                </div>
+                <div class="uk-state-box uk-state-err">
+                  <small>ERROR STATE</small>
+                  <strong>Gagal memuat daftar resep</strong>
+                  <p>Koneksi terputus sebelum data diterima. Periksa jaringan lalu muat ulang.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5B: 3-Mode Interactive Prototype Switcher (Inspired by reference tabs!) -->
+        <div class="proto-mode-bar" role="tablist" aria-label="Pilih mode tampilan prototipe">
+          <button type="button" class="proto-mode-btn is-active" data-proto-tab="local">PROTOTIPE LOKAL (17 LAYAR)</button>
+          <button type="button" class="proto-mode-btn" data-proto-tab="demo">LIVE MINI-DEMO (PORSI &amp; BELANJA)</button>
+          <button type="button" class="proto-mode-btn" data-proto-tab="figma">FIGMA EMBED (IFRAME)</button>
+        </div>
+
+        <!-- TAB 1: Local 17-Screen Interactive Prototype -->
+        <div id="proto-panel-local" class="proto-workspace">
+          <div class="phone-stage">
+            <div class="phone-device" role="region" aria-label="Simulator aplikasi Takar">
+              <div class="phone-status">
+                <span>09:41</span>
+                <span>5G · 100%</span>
+              </div>
+              <div id="proto-viewport" class="phone-viewport"></div>
+            </div>
+            <div class="phone-caption">
+              <span id="proto-active-label">04 · Beranda (sHome)</span>
+              <button type="button" id="proto-reset-btn" class="link-btn-dark">Reset ke Layar Masuk</button>
+            </div>
+          </div>
+
+          <aside class="proto-sidebar">
+            <div class="proto-info-card">
+              <span class="kicker" id="proto-flow-tag">FLOW 2 · BERANDA</span>
+              <h3 id="proto-info-title">04 · Beranda</h3>
+              <p id="proto-info-desc">Halaman utama penemuan resep hemat dengan pencarian cepat, filter alat dapur, kartu resep unggulan, dan daftar resep terbaru.</p>
+            </div>
+
+            <div class="flow-list-wrap">
+              <div class="flow-list-title">Lompat Langsung ke 17 Layar Wireflow</div>
+              <div id="screen-nav-list" class="screen-nav-list"></div>
+            </div>
+          </aside>
+        </div>
+
+        <!-- TAB 2: Live Mini-Demo (Interactive Portion & Budget Calculator) -->
+        <div id="proto-panel-demo" class="demo-panel is-hidden">
+          <div class="demo-grid">
+            <div class="demo-controls">
+              <p class="kicker">SIMULASI INTERAKTIF · TAKAR</p>
+              <h3>Simulasi Skala Porsi &amp; Rincian Belanja</h3>
+              <p class="section-desc" style="margin-bottom:20px;">
+                Pilih resep, atur jumlah porsi secara bebas (1 sampai 50), dan lihat bagaimana Takar menghitung kebutuhan bahan utama serta menahan takaran garam agar tidak ikut dikali penuh.
+              </p>
+
+              <div class="demo-group">
+                <label class="demo-label">Pilih Resep</label>
+                <div class="demo-btn-row" id="demo-recipe-btns">
+                  <button type="button" class="demo-choice is-active" data-demo-recipe="ayam">Ayam Kecap (Rp 9.000/porsi)</button>
+                  <button type="button" class="demo-choice" data-demo-recipe="kangkung">Tumis Kangkung (Rp 3.000/porsi)</button>
+                  <button type="button" class="demo-choice" data-demo-recipe="nasgor">Nasi Goreng Telur (Rp 6.000/porsi)</button>
+                </div>
+              </div>
+
+              <div class="demo-group">
+                <label class="demo-label" for="demo-portion-range">Jumlah Porsi: <strong id="demo-portion-val">5 porsi</strong></label>
+                <input id="demo-portion-range" type="range" min="1" max="50" value="5" class="demo-slider" />
+                <div class="demo-btn-row" style="margin-top:8px;">
+                  <button type="button" class="demo-quick" data-demo-quick="1">1</button>
+                  <button type="button" class="demo-quick" data-demo-quick="5">5</button>
+                  <button type="button" class="demo-quick" data-demo-quick="20">20</button>
+                  <button type="button" class="demo-quick" data-demo-quick="50">50</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="demo-output">
+              <div class="motif-kicker">HASIL KALKULASI OTOMATIS</div>
+              <h3 class="motif-title" id="demo-out-title">Ayam Kecap Rumahan</h3>
+              <div class="motif-budget" style="margin-top:14px;">
+                <div>
+                  <span class="budget-label" id="demo-out-sub">Total Belanja (5 porsi)</span>
+                  <strong class="budget-total" id="demo-out-total">Rp 45.000</strong>
+                </div>
+                <span class="budget-per" id="demo-out-per">Rp 9.000 / porsi</span>
+              </div>
+              <ul class="motif-ingredients" id="demo-out-list"></ul>
+              <p id="demo-out-tip" style="margin:12px 0 0;font-size:12px;font-weight:600;color:#9A5B13;"></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3: Figma Embed (Iframe) -->
+        <div id="proto-panel-figma" class="figma-panel is-hidden">
+          <div class="figma-head">
+            <div>
+              <h3>Embed File Figma Asli (Takar · 17 Layar &amp; Garis Alur)</h3>
+              <p class="section-desc">Muat langsung kanvas Figma jika ingin memeriksa struktur layer, UI Kit, dan garis konektor alur secara langsung.</p>
+            </div>
+            <div class="hero-actions">
+              <button type="button" id="load-figma-btn" class="btn-primary">Muat Embed Figma</button>
+              <a href="https://www.figma.com/design/EtORdvj5yRuz7avfIrm8Uv" target="_blank" rel="noopener noreferrer" class="btn-secondary">Buka di Figma &rarr;</a>
+            </div>
+          </div>
+          <div id="figma-frame-wrap" class="figma-frame-wrap">
+            <p class="figma-placeholder">Klik tombol <strong>Muat Embed Figma</strong> di atas untuk memuat kanvas Figma secara langsung di sini (memerlukan koneksi internet).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 · TEST & ITERASI -->
+    <section id="test" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">06 · TEST &amp; ITERASI DESAIN</p>
+          <h2>Evaluasi Alur &amp; Penyempurnaan yang Dilakukan</h2>
+          <p class="section-desc">
+            Berdasarkan peninjauan kesesuaian 1-per-1 terhadap dokumen <code>WIREFLOW FIX FIX</code> dan standar aksesibilitas UI, berikut 3 iterasi utama yang diperbaiki dari rancangan awal ke versi final:
+          </p>
+        </div>
+
+        <ol class="ideate-ledger">
+          <li>
+            <span class="fl-num">I-1</span>
+            <div class="fl-name">Pemisahan 5 Sub-Layar Wireflow (12 &rarr; 17 Layar)</div>
+            <div class="fl-note">Layar <em>Verifikasi Selesai</em>, <em>Cari Resep Awal</em>, <em>Selesai Masak</em>, <em>Form Beri Ulasan</em>, dan <em>Profil Pengguna</em> dipisahkan dari layar induknya agar seluruh 7 alur wireflow dapat diuji 1-per-1 tanpa lompatan mendadak.</div>
+          </li>
+          <li>
+            <span class="fl-num">I-2</span>
+            <div class="fl-name">Peningkatan Keterbacaan Mode Masak &amp; Target Sentuh</div>
+            <div class="fl-note">Ukuran teks instruksi di <em>Mode Masak</em> dinaikkan ke 24-28px dan seluruh tombol utama ditetapkan minimal 44-50px agar tetap nyaman terbaca dan ditekan saat memasak di dapur.</div>
+          </li>
+          <li>
+            <span class="fl-num">I-3</span>
+            <div class="fl-name">Kontras WCAG AA &amp; Penanda Jujur pada Prototipe</div>
+            <div class="fl-note">Seluruh pasangan teks dan tombol diuji minimal rasio 4.5:1 (Terracotta <code>#B84220</code> 5.3:1, Sage <code>#2E5E4E</code> 7.6:1), serta data contoh statistik diberi penanda jujur <code>[Data Prototipe]</code>.</div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 07 · REFLEKSI & KONTAK -->
+    <section id="refleksi" class="section section-surface">
+      <div class="container about-grid">
+        <div>
+          <p class="kicker">07 · REFLEKSI &amp; KONTAK</p>
+          <h2>Abdul Aziz Mushthofa</h2>
+          <p class="about-bio">
+            Dari studi kasus <strong>Takar</strong>, pembelajaran terpenting adalah bahwa desain yang baik tidak berhenti pada tampilan rapi, melainkan harus menjawab konteks nyata pengguna di lapangan: dapur yang terang, tangan yang sibuk, alat masak terbatas, serta anggaran yang terukur.
+          </p>
+          <p class="about-submeta">
+            NIM 254311015 · Kelas TRPL 3A · Prodi Teknologi Rekayasa Perangkat Lunak, Politeknik Negeri Madiun<br />
+            Dosen Pengampu: Rahmania Kumalasari, S.Kom., M.Kom.
+          </p>
+        </div>
+        <div class="about-links">
+          <button type="button" id="copy-email-btn" class="about-link-item">
+            <span>Salin Email (a123z4i6z@gmail.com)</span>
+            <span id="copy-email-status">Salin</span>
+          </button>
+          <a href="https://www.figma.com/design/EtORdvj5yRuz7avfIrm8Uv" target="_blank" rel="noopener noreferrer" class="about-link-item">
+            <span>File Figma Lengkap (Cover, UI Kit &amp; 17 Layar)</span>
+            <span>Buka &rarr;</span>
+          </a>
+          <a href="https://github.com/Artemisee77" target="_blank" rel="noopener noreferrer" class="about-link-item">
+            <span>GitHub · @Artemisee77</span>
+            <span>Kunjungi &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Abdul Aziz Mushthofa · Portofolio UI/UX Takar</span>
+      <a href="#top">Kembali ke atas &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
