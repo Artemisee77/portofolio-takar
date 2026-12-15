@@ -422,6 +422,43 @@ h1, h2, h3 { font-family: var(--serif); margin: 0; }
   font-size: 13.5px; color: var(--web-muted); line-height: 1.5;
 }
 
+.testing-scenarios { margin-top: 10px; }
+.scenarios-title {
+  font-family: var(--serif); font-size: 21px; color: var(--web-ink);
+  margin: 0 0 14px;
+}
+.scenario-table-wrap {
+  border: 1px solid var(--web-border); border-radius: 14px;
+  background: var(--web-surface); overflow-x: auto;
+}
+.scenario-table {
+  width: 100%; border-collapse: collapse; text-align: left;
+  font-size: 14px; color: var(--web-ink);
+}
+.scenario-table th {
+  padding: 14px 20px; font-size: 10.5px; font-weight: 800;
+  letter-spacing: 0.1em; color: var(--web-muted);
+  border-bottom: 1px solid var(--web-border);
+  background: var(--web-bg);
+}
+.scenario-table td {
+  padding: 18px 20px; border-bottom: 1px solid var(--web-border);
+  vertical-align: middle; line-height: 1.45;
+}
+.scenario-table tbody tr:last-child td { border-bottom: 0; }
+.scenario-table td:first-child { font-weight: 700; width: 32%; }
+.scenario-table td:nth-child(2) { width: 16%; white-space: nowrap; }
+.scenario-table td:last-child { color: var(--web-muted); }
+.status-badge {
+  display: inline-block; padding: 5px 11px; border-radius: 6px;
+  font-size: 11px; font-weight: 800; letter-spacing: 0.08em;
+  color: #5EC29A; background: rgba(46, 94, 78, 0.22);
+  border: 1px solid #3F8A6E;
+}
+html[data-theme="light"] .status-badge {
+  color: #1F5141; background: #EAF2EE; border-color: #2E5E4E;
+}
+
 /* 07 Tautan & Kontak */
 .contact-head { margin-bottom: 18px; }
 .contact-grid {
