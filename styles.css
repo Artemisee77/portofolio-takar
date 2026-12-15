@@ -379,24 +379,44 @@ h1, h2, h3 { font-family: var(--serif); margin: 0; }
 }
 .figma-placeholder { padding: 24px; text-align: center; font-size: 13.5px; color: var(--web-muted); max-width: 460px; }
 
-/* 07 Refleksi & Kontak */
-.about-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 36px; align-items: center; }
-.about-bio { margin: 12px 0 0; font-size: 15px; color: var(--web-muted); }
-.about-submeta { margin: 14px 0 0; font-size: 12.5px; font-weight: 700; color: var(--web-ink); }
-.about-links { display: flex; flex-direction: column; gap: 10px; }
-.about-link-item {
-  width: 100%; text-align: left;
-  display: flex; justify-content: space-between; align-items: center;
-  padding: 16px 18px; border-radius: 12px; background: var(--web-bg);
-  border: 1px solid var(--web-border); font-size: 14px; font-weight: 700; color: var(--web-ink);
+/* 07 Tautan & Kontak */
+.contact-head { margin-bottom: 18px; }
+.contact-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
 }
-.about-link-item:hover { border-color: var(--web-accent); color: var(--web-accent); }
+.contact-card {
+  width: 100%; text-align: left;
+  display: flex; flex-direction: column; gap: 10px;
+  padding: 24px 24px 20px; border-radius: 16px;
+  background: var(--web-bg); border: 1px solid var(--web-border);
+  color: var(--web-ink);
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.contact-card:hover {
+  border-color: var(--web-accent);
+  transform: translateY(-2px);
+}
+.contact-tag {
+  font-size: 10.5px; font-weight: 800; letter-spacing: 0.1em; color: var(--web-accent);
+}
+.contact-title {
+  font-family: var(--serif); font-size: 20px; font-weight: 700; color: var(--web-ink);
+  line-height: 1.25; word-break: break-word;
+}
+.contact-foot {
+  margin-top: auto; padding-top: 14px; border-top: 1px solid var(--web-border);
+  display: flex; justify-content: space-between; align-items: center; gap: 10px;
+  font-size: 12.5px; color: var(--web-muted);
+}
+.contact-action {
+  font-weight: 700; color: var(--web-accent); white-space: nowrap;
+}
 
 .site-footer { padding: 26px 0; border-top: 1px solid var(--web-border); font-size: 13px; color: var(--web-muted); }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
 
 @media (max-width: 960px) {
-  .hero-grid, .editorial-split, .persona-grid, .define-grid, .uk-comp-grid, .proto-workspace, .demo-grid, .about-grid {
+  .hero-grid, .editorial-split, .persona-grid, .define-grid, .uk-comp-grid, .proto-workspace, .demo-grid, .contact-grid {
     grid-template-columns: 1fr;
   }
   .identity-grid { grid-template-columns: repeat(2, 1fr); }
