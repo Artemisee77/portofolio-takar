@@ -143,6 +143,10 @@ h1, h2, h3 { font-family: var(--serif); margin: 0; }
   border: 1px solid var(--border-strong); border-radius: 18px; padding: 26px;
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.32);
 }
+.motif-photo {
+  width: 100%; height: 148px; object-fit: cover; border-radius: 12px;
+  border: 1px solid var(--border); margin-bottom: 16px; display: block;
+}
 .motif-kicker { font-size: 10px; font-weight: 800; letter-spacing: 0.1em; color: var(--sage); }
 .motif-title { font-size: 24px; margin-top: 6px; color: var(--ink); }
 .motif-sub { font-size: 13px; color: var(--muted); margin: 6px 0 16px; }
@@ -328,7 +332,8 @@ h1, h2, h3 { font-family: var(--serif); margin: 0; }
 .m-chip { padding: 6px 10px; border-radius: 6px; font-size: 11px; font-weight: 700; border: 1px solid var(--border-strong); background: var(--surface); color: var(--ink); }
 .m-chip.is-active { background: var(--accent); color: #FFFFFF; border-color: var(--accent); }
 .m-chip.is-sage { background: var(--sage-soft); color: var(--sage); border-color: var(--sage); }
-.m-photo { height: 104px; border-radius: 8px; background: var(--subtle); border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; color: var(--muted); }
+.m-photo { height: 118px; border-radius: 8px; background: var(--subtle); border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; color: var(--muted); overflow: hidden; }
+.m-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .m-nav { display: grid; grid-template-columns: repeat(5, 1fr); background: var(--surface); border-top: 1px solid var(--border); padding: 8px 4px 12px; flex-shrink: 0; }
 .m-nav button { background: none; border: 0; display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 10px; font-weight: 600; color: var(--muted); padding: 4px 0; }
 .m-nav button .m-bar { width: 18px; height: 3px; border-radius: 2px; background: var(--border); }
@@ -379,6 +384,44 @@ h1, h2, h3 { font-family: var(--serif); margin: 0; }
 }
 .figma-placeholder { padding: 24px; text-align: center; font-size: 13.5px; color: var(--web-muted); max-width: 460px; }
 
+/* 06 User Testing Evidence */
+.testing-evidence { display: flex; flex-direction: column; gap: 22px; }
+.testing-meta-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px;
+  background: var(--web-border); border: 1px solid var(--web-border);
+  border-radius: 14px; overflow: hidden;
+}
+.testing-meta-item {
+  background: var(--web-surface); padding: 18px 20px;
+  display: flex; flex-direction: column; gap: 6px;
+}
+.testing-meta-item span {
+  font-size: 10.5px; font-weight: 800; letter-spacing: 0.1em; color: var(--web-accent);
+}
+.testing-meta-item strong {
+  font-size: 14px; font-weight: 700; color: var(--web-ink); line-height: 1.4;
+}
+.testing-gallery {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;
+}
+.testing-card {
+  margin: 0; background: var(--web-surface); border: 1px solid var(--web-border);
+  border-radius: 16px; overflow: hidden; display: flex; flex-direction: column;
+}
+.testing-card img {
+  width: 100%; height: 380px; object-fit: cover; object-position: center 22%;
+  display: block; border-bottom: 1px solid var(--web-border);
+}
+.testing-card figcaption {
+  padding: 18px 20px; display: flex; flex-direction: column; gap: 6px;
+}
+.testing-card figcaption strong {
+  font-family: var(--serif); font-size: 17px; color: var(--web-ink);
+}
+.testing-card figcaption span {
+  font-size: 13.5px; color: var(--web-muted); line-height: 1.5;
+}
+
 /* 07 Tautan & Kontak */
 .contact-head { margin-bottom: 18px; }
 .contact-grid {
@@ -416,7 +459,7 @@ h1, h2, h3 { font-family: var(--serif); margin: 0; }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
 
 @media (max-width: 960px) {
-  .hero-grid, .editorial-split, .persona-grid, .define-grid, .uk-comp-grid, .proto-workspace, .demo-grid, .contact-grid {
+  .hero-grid, .editorial-split, .persona-grid, .define-grid, .uk-comp-grid, .proto-workspace, .demo-grid, .testing-meta-grid, .testing-gallery, .contact-grid {
     grid-template-columns: 1fr;
   }
   .identity-grid { grid-template-columns: repeat(2, 1fr); }

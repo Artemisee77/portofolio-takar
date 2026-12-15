@@ -67,6 +67,7 @@
 
         <!-- Tactile Light Parchment App Preview floating on Studio Canvas -->
         <aside class="hero-motif" aria-label="Pratinjau pengatur porsi otomatis">
+          <img src="assets/menus/ayam-kecap.jpg" alt="Ayam Kecap Rumahan" class="motif-photo" />
           <div class="motif-kicker">FITUR INTI · PENGATUR PORSI OTOMATIS</div>
           <h2 class="motif-title">Ayam Kecap Rumahan</h2>
           <p class="motif-sub">Klik jumlah porsi untuk menguji perhitungan takaran dan biaya:</p>
@@ -405,6 +406,7 @@
             </div>
 
             <div class="demo-output">
+              <img id="demo-out-img" src="assets/menus/ayam-kecap.jpg" alt="Ayam Kecap Rumahan" class="motif-photo" />
               <div class="motif-kicker">HASIL KALKULASI OTOMATIS</div>
               <h3 class="motif-title" id="demo-out-title">Ayam Kecap Rumahan</h3>
               <div class="motif-budget" style="margin-top:14px;">
@@ -443,11 +445,50 @@
     <section id="test" class="section">
       <div class="container">
         <div class="section-head">
-          <p class="kicker">06 · TEST &amp; ITERASI DESAIN</p>
-          <h2>Evaluasi Alur &amp; Penyempurnaan yang Dilakukan</h2>
+          <p class="kicker">06 · USER TESTING &amp; ITERASI DESAIN</p>
+          <h2>Bukti User Testing &amp; Evaluasi Prototipe</h2>
           <p class="section-desc">
-            Berdasarkan peninjauan kesesuaian 1-per-1 terhadap dokumen <code>WIREFLOW FIX FIX</code> dan standar aksesibilitas UI, berikut 3 iterasi utama yang diperbaiki dari rancangan awal ke versi final:
+            Prototipe interaktif <strong>Takar</strong> diuji langsung pada perangkat ponsel bersama partisipan mahasiswa untuk memvalidasi kejelasan alur, keterbacaan takaran bahan, serta kenyamanan target sentuh.
           </p>
+        </div>
+
+        <div class="testing-evidence">
+          <div class="testing-meta-grid">
+            <div class="testing-meta-item">
+              <span>METODE PENGUJIAN</span>
+              <strong>Moderated Usability Testing (Mobile Prototype)</strong>
+            </div>
+            <div class="testing-meta-item">
+              <span>SKENARIO UJI</span>
+              <strong>Cari Resep, Ubah Porsi &amp; Input Bahan/Takaran</strong>
+            </div>
+            <div class="testing-meta-item">
+              <span>HASIL UTAMA</span>
+              <strong>Alur dipahami tanpa bantuan; tombol &amp; biaya jelas</strong>
+            </div>
+          </div>
+
+          <div class="testing-gallery">
+            <figure class="testing-card">
+              <img src="assets/testing/testing-1.jpg" alt="Partisipan menguji layar Bahan dan Takaran Jelas pada prototipe Figma di smartphone" loading="lazy" />
+              <figcaption>
+                <strong>Sesi Interaksi Layar · Bahan &amp; Takaran Jelas</strong>
+                <span>Penguji mencoba langsung pemilihan satuan takaran (sdt/sdm/gram/siung) dan kolom perkiraan biaya per porsi pada prototipe Figma di perangkat ponsel.</span>
+              </figcaption>
+            </figure>
+            <figure class="testing-card">
+              <img src="assets/testing/testing-2.jpg" alt="Dokumentasi partisipan menunjukkan layar prototipe Takar saat user testing" loading="lazy" />
+              <figcaption>
+                <strong>Dokumentasi Partisipan · Verifikasi Keterbacaan Mobile</strong>
+                <span>Validasi langsung kontras teks, jarak sentuh tombol, dan kejelasan informasi estimasi biaya (Rp 3.000 / porsi) saat digunakan dengan satu tangan.</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="section-head" style="margin-top:48px;margin-bottom:20px;">
+          <p class="kicker">ITERASI PERBAIKAN</p>
+          <h3 style="font-size:24px;color:var(--web-ink);">3 Penyempurnaan Utama Pasca Evaluasi</h3>
         </div>
 
         <ol class="ideate-ledger">

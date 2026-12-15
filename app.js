@@ -214,7 +214,7 @@
             </div>
             <h3 class="m-h2">Resep Populer</h3>
             <div class="m-card" data-go="06" style="cursor:pointer;display:flex;flex-direction:column;gap:8px;">
-              <div class="m-photo">[FOTO AYAM KECAP RUMAHAN]</div>
+              <div class="m-photo"><img src="assets/menus/ayam-kecap.jpg" alt="Ayam Kecap Rumahan" loading="lazy" /></div>
               <div class="m-chip-row">
                 <span class="m-chip is-sage">Rp 9.000 / porsi</span>
                 <span class="m-chip">Cocok untuk 1 orang</span>
@@ -224,13 +224,13 @@
             </div>
             <h3 class="m-h2">Resep Terbaru &amp; Hemat</h3>
             ${[
-              ["Nasi Goreng Telur", "Rp 6.000 / porsi", "15 mnt · Wajan · Cocok untuk 1 orang"],
-              ["Tumis Kangkung", "Rp 3.000 / porsi", "10 mnt · Wajan · Bisa 1-50 porsi"],
+              ["Nasi Goreng Telur", "Rp 6.000 / porsi", "15 mnt · Wajan · Cocok untuk 1 orang", "assets/menus/nasi-goreng.jpg"],
+              ["Tumis Kangkung", "Rp 3.000 / porsi", "10 mnt · Wajan · Bisa 1-50 porsi", "assets/menus/tumis-kangkung.jpg"],
             ]
               .map(
-                ([t, pr, m]) => `
+                ([t, pr, m, img]) => `
                 <div class="m-card" data-go="06" style="cursor:pointer;display:flex;gap:10px;align-items:center;">
-                  <div style="width:52px;height:52px;border-radius:8px;background:var(--subtle);display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:var(--muted);flex-shrink:0;">FOTO</div>
+                  <img src="${img}" alt="${t}" loading="lazy" style="width:56px;height:56px;border-radius:8px;object-fit:cover;border:1px solid var(--border);flex-shrink:0;" />
                   <div>
                     <div style="font-size:13.5px;font-weight:700;">${t}</div>
                     <div style="font-size:12px;font-weight:700;color:var(--sage);">${pr}</div>
@@ -276,9 +276,12 @@
               <span class="m-chip is-active">${state.toolFilter} &times;</span>
               <span class="m-chip is-sage">&le; Rp 10.000 &times;</span>
             </div>
-            <div class="m-card" data-go="06" style="cursor:pointer;">
-              <div style="font-weight:700;font-size:13.5px;">Nasi Tim Ayam ${state.toolFilter}</div>
-              <div style="font-size:12px;font-weight:700;color:var(--sage);">Rp 8.000 / porsi · 30 mnt</div>
+            <div class="m-card" data-go="06" style="cursor:pointer;display:flex;gap:10px;align-items:center;">
+              <img src="assets/menus/nasi-tim-ayam.jpg" alt="Nasi Tim Ayam" loading="lazy" style="width:56px;height:56px;border-radius:8px;object-fit:cover;border:1px solid var(--border);flex-shrink:0;" />
+              <div>
+                <div style="font-weight:700;font-size:13.5px;">Nasi Tim Ayam ${state.toolFilter}</div>
+                <div style="font-size:12px;font-weight:700;color:var(--sage);">Rp 8.000 / porsi · 30 mnt</div>
+              </div>
             </div>
             <div class="m-card" style="border-radius:16px;display:flex;flex-direction:column;gap:12px;margin-top:4px;">
               <div class="m-h2">Filter Alat &amp; Anggaran</div>
@@ -317,7 +320,7 @@
               <button type="button" class="m-back" data-go="04">&larr; Detail Resep</button>
               <button type="button" class="link-btn" data-go="12">Simpan</button>
             </div>
-            <div class="m-photo">[FOTO AYAM KECAP RUMAHAN]</div>
+            <div class="m-photo"><img src="assets/menus/ayam-kecap.jpg" alt="Ayam Kecap Rumahan" loading="lazy" /></div>
             <h2 class="m-h1">Ayam Kecap Rumahan</h2>
             <div class="m-chip-row">
               <span class="m-chip">Cocok untuk 1 orang</span>
@@ -574,15 +577,21 @@
                 )
                 .join("")}
             </div>
-            <div class="m-card" data-go="06" style="cursor:pointer;">
-              <div class="m-h2">Ayam Kecap Rumahan</div>
-              <p class="m-sub">Rp 9.000 / porsi · ${state.koleksiTab}</p>
-              <div style="font-size:11px;font-weight:700;color:var(--sage);margin-top:4px;">5 porsi terakhir</div>
+            <div class="m-card" data-go="06" style="cursor:pointer;display:flex;gap:10px;align-items:center;">
+              <img src="assets/menus/ayam-kecap.jpg" alt="Ayam Kecap Rumahan" loading="lazy" style="width:56px;height:56px;border-radius:8px;object-fit:cover;border:1px solid var(--border);flex-shrink:0;" />
+              <div>
+                <div class="m-h2">Ayam Kecap Rumahan</div>
+                <p class="m-sub">Rp 9.000 / porsi · ${state.koleksiTab}</p>
+                <div style="font-size:11px;font-weight:700;color:var(--sage);margin-top:2px;">5 porsi terakhir</div>
+              </div>
             </div>
-            <div class="m-card" data-go="06" style="cursor:pointer;">
-              <div class="m-h2">Tumis Kangkung</div>
-              <p class="m-sub">Rp 3.000 / porsi · Disalin dari [Penulis Asli]</p>
-              <div style="font-size:11px;font-weight:700;color:var(--sage);margin-top:4px;">20 porsi terakhir</div>
+            <div class="m-card" data-go="06" style="cursor:pointer;display:flex;gap:10px;align-items:center;">
+              <img src="assets/menus/tumis-kangkung.jpg" alt="Tumis Kangkung" loading="lazy" style="width:56px;height:56px;border-radius:8px;object-fit:cover;border:1px solid var(--border);flex-shrink:0;" />
+              <div>
+                <div class="m-h2">Tumis Kangkung</div>
+                <p class="m-sub">Rp 3.000 / porsi · Disalin dari [Penulis Asli]</p>
+                <div style="font-size:11px;font-weight:700;color:var(--sage);margin-top:2px;">20 porsi terakhir</div>
+              </div>
             </div>
           </div>
           ${renderNav("Koleksi")}`;
@@ -742,6 +751,7 @@
   const DEMO_RECIPES = {
     ayam: {
       title: "Ayam Kecap Rumahan",
+      img: "assets/menus/ayam-kecap.jpg",
       perPortion: 9000,
       calc: (p) => [
         ["Ayam potong", `${p * 100 >= 1000 ? (p * 0.1).toFixed(1).replace(".0", "") + " kg" : p * 100 + " g"}`],
@@ -753,6 +763,7 @@
     },
     kangkung: {
       title: "Tumis Kangkung Hemat",
+      img: "assets/menus/tumis-kangkung.jpg",
       perPortion: 3000,
       calc: (p) => [
         ["Kangkung segar", `${Math.max(1, Math.ceil(p * 0.5))} ikat`],
@@ -764,6 +775,7 @@
     },
     nasgor: {
       title: "Nasi Goreng Telur",
+      img: "assets/menus/nasi-goreng.jpg",
       perPortion: 6000,
       calc: (p) => [
         ["Nasi putih dingin", `${p} piring`],
@@ -782,6 +794,11 @@
     const r = DEMO_RECIPES[demoRecipeKey];
     document.getElementById("demo-portion-val").textContent = `${demoPortion} porsi`;
     document.getElementById("demo-out-title").textContent = r.title;
+    const outImg = document.getElementById("demo-out-img");
+    if (outImg) {
+      outImg.src = r.img;
+      outImg.alt = r.title;
+    }
     document.getElementById("demo-out-sub").textContent = `Total Belanja (${demoPortion} porsi)`;
     document.getElementById("demo-out-total").textContent = `Rp ${(r.perPortion * demoPortion).toLocaleString("id-ID")}`;
     document.getElementById("demo-out-per").textContent = `Rp ${r.perPortion.toLocaleString("id-ID")} / porsi`;
