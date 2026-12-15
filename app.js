@@ -139,7 +139,7 @@
               <h2 class="m-h1">Mari memasak hemat.</h2>
               <p class="m-sub" style="margin-top:4px;">Masuk untuk membuka resep tersimpan, pengatur porsi, dan estimasi biaya dapurmu.</p>
             </div>
-            <div class="m-field"><label>Email</label><input type="email" placeholder="email@contoh.com" /></div>
+            <div class="m-field"><label>Email</label><input type="email" value="a123z4i6z@gmail.com" placeholder="a123z4i6z@gmail.com" /></div>
             <div class="m-field"><label>Kata sandi</label><input type="password" placeholder="Masukkan kata sandi" /></div>
             <button type="button" class="m-btn m-btn-primary" data-go="04">Masuk ke Takar</button>
             <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
@@ -156,8 +156,8 @@
             <button type="button" class="m-back" data-go="01">&larr; Kembali</button>
             <h2 class="m-h1">Buat Akun Baru</h2>
             <p class="m-sub">Simpan resep favoritmu dan tulis resep dengan takaran jelas.</p>
-            <div class="m-field"><label>Nama lengkap</label><input type="text" placeholder="Nama panggilan atau lengkap" /></div>
-            <div class="m-field"><label>Email</label><input type="email" placeholder="email@contoh.com" /></div>
+            <div class="m-field"><label>Nama lengkap</label><input type="text" value="Abdul Aziz" placeholder="Abdul Aziz" /></div>
+            <div class="m-field"><label>Email</label><input type="email" value="a123z4i6z@gmail.com" placeholder="a123z4i6z@gmail.com" /></div>
             <div class="m-field"><label>Kata sandi</label><input type="password" placeholder="Minimal 8 karakter" /></div>
             <div class="m-field"><label>Konfirmasi kata sandi</label><input type="password" placeholder="Ulangi kata sandi" /></div>
             <button type="button" class="m-btn m-btn-primary" data-go="03">Daftar Akun</button>
@@ -170,7 +170,7 @@
           <div class="m-scroll">
             <button type="button" class="m-back" data-go="02">&larr; Kembali</button>
             <h2 class="m-h1">Verifikasi Email</h2>
-            <p class="m-sub">Masukkan 6 digit kode verifikasi yang dikirim ke email kamu.</p>
+            <p class="m-sub">Masukkan 6 digit kode verifikasi yang dikirim ke <strong>a123z4i6z@gmail.com</strong>.</p>
             <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:8px 0;">
               ${["4", "8", "2", "9", "-", "-"]
                 .map(
@@ -604,7 +604,8 @@
             <div class="m-card" style="display:flex;align-items:center;gap:12px;">
               <div style="width:48px;height:48px;border-radius:24px;background:var(--subtle);border:1px solid var(--border-strong);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-weight:700;">AA</div>
               <div>
-                <div style="font-weight:700;font-size:14px;">[Nama Pengguna]</div>
+                <div style="font-weight:700;font-size:14px;">Abdul Aziz</div>
+                <div class="m-sub" style="font-size:11.5px;">a123z4i6z@gmail.com</div>
                 <div class="m-sub">4 Resep Terbit · 12 Tersimpan</div>
               </div>
             </div>
